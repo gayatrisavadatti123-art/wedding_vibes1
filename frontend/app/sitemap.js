@@ -1,0 +1,1 @@
+export default function sitemap(){const base=process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/,"");if(!base)return [];return ["","about","services","booking","contact","reviews","impressum","privacy"].map(path=>({url:base+(path?"/"+path:""),changeFrequency:"monthly",priority:path?0.7:1}))}

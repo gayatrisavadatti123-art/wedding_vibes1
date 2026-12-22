@@ -1,0 +1,120 @@
+/* V8 | Owner reference: full-width wedding image, two-column composition,
+   and the original floral-camera artwork on an effectively transparent ground. */
+.site-header {background:#f4f0e5;}
+.header-inner {width:min(1510px,calc(100% - 64px));}
+.site-header .wv-reference-logo,
+.footer .wv-reference-logo {
+  background:transparent;
+  mix-blend-mode:multiply;
+}
+.site-header .wv-reference-logo--square > img,
+.footer .wv-reference-logo--square > img {
+  /* Neutralize only the light paper visually. The actual logo is unmodified. */
+  filter:brightness(1.10) contrast(1.045);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(0deg,transparent,#000 5%,#000 95%,transparent);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(0deg,transparent,#000 5%,#000 95%,transparent);
+  mask-composite:intersect;
+}
+.wv-home-hero {
+  background:#e4d7c5;
+  min-height:calc(100svh - var(--wv-header-height));
+}
+.wv-home-hero .wv-theme-background img {
+  filter:blur(clamp(9px,1.2vw,15px)) sepia(.13) saturate(.78);
+  object-position:72% 44%;
+}
+.wv-home-hero .wv-theme-overlay {
+  background:linear-gradient(90deg,#f4eee4e9 0%,#eee4d6d9 46%,#e6d0b490 100%);
+}
+/* No local stacking contexts around the logo: blend with the real photo and
+   its ivory glow, rather than generating a rectangular paper tile. */
+.wv-home-hero .wv-theme-content {
+  position:relative;
+  z-index:auto;
+  isolation:auto;
+  perspective:none;
+  width:min(1420px,calc(100% - 90px));
+  padding-block:clamp(62px,6.5vw,88px) 65px;
+}
+.wv-home-layout {
+  grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);
+  gap:clamp(38px,4.4vw,68px);
+  align-items:center;
+}
+.wv-home-copy h1 {
+  font-size:clamp(49px,5.6vw,89px);
+  line-height:1.015;
+  letter-spacing:-.055em;
+  color:#2b1b12;
+}
+.wv-home-intro {
+  font-size:clamp(16px,1.52vw,19px);
+  line-height:1.84;
+  margin-top:25px;
+  color:#4e3b2e!important;
+}
+.wv-home-actions {margin-top:29px;gap:26px;}
+.wv-home-emblem.wv-floating-emblem {
+  position:relative;
+  z-index:auto;
+  isolation:auto;
+  perspective:none;
+  overflow:visible;
+  background:transparent;
+}
+.wv-home-emblem.wv-floating-emblem .wv-emblem-glow {
+  z-index:0;
+  background:radial-gradient(ellipse at 50% 50%,#fff8ecee 0%,#fff3e0b8 23%,#fff0d87a 39%,#fff0d42a 56%,transparent 72%);
+}
+.wv-home-emblem.wv-floating-emblem .wv-reference-logo--hero {
+  z-index:5;
+  background:transparent;
+  border:0;
+  width:min(97%,580px);
+  height:clamp(148px,16.5vw,215px);
+  mix-blend-mode:multiply;
+}
+.wv-home-emblem.wv-floating-emblem .wv-reference-logo--hero.wv-reference-logo--square > img {
+  filter:brightness(1.10) contrast(1.045);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(0deg,transparent,#000 6%,#000 94%,transparent);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(0deg,transparent,#000 6%,#000 94%,transparent);
+  mask-composite:intersect;
+}
+.wv-home-emblem.wv-floating-emblem .wv-lens-3d {opacity:.11;z-index:1;}
+.wv-gold-orbits {z-index:2;width:min(80%,460px);}
+.wv-gold-orbits i {border-width:2.2px;opacity:.94;}
+.wv-gold-orbits i:nth-child(2) {border-width:1.8px;opacity:.86;}
+.wv-gold-orbits i:nth-child(3) {border-width:1.5px;opacity:.77;}
+.wv-hero-glint {z-index:3;}
+@media(min-width:951px) and (max-width:1120px){
+ :root{--wv-header-height:115px;}
+ .header-inner{width:calc(100% - 64px);gap:20px;}
+ .site-header .wv-reference-logo{width:280px;height:104px;}
+ .nav{gap:clamp(15px,1.8vw,20px);}
+}
+@media(max-width:950px){
+ .header-inner{width:calc(100% - 32px);}
+ .wv-home-hero .wv-theme-content{width:calc(100% - 56px);}
+}
+@media(max-width:860px){
+ .wv-home-hero .wv-theme-content{width:calc(100% - 48px);padding-block:24px 48px;}
+ .wv-home-layout{display:flex;flex-direction:column;gap:24px;align-items:stretch;}
+ .wv-home-hero .wv-theme-overlay{background:linear-gradient(0deg,#f4eee4e9 4%,#eee4d6dd 51%,#e6d0b49c 100%);}
+ .wv-home-copy h1{font-size:clamp(45px,8.3vw,76px);}
+ .wv-home-intro{font-size:16px;line-height:1.76;margin-top:20px;}
+ .wv-home-emblem.wv-floating-emblem .wv-reference-logo--hero{width:min(95%,500px);height:clamp(140px,26vw,185px);}
+ .wv-gold-orbits{width:min(77%,380px);}
+}
+@media(max-width:600px){
+ .header-inner{width:calc(100% - 24px);}
+ .wv-home-hero .wv-theme-content{width:calc(100% - 32px);padding-block:12px 40px;}
+ .wv-home-layout{gap:10px;}
+ .wv-home-copy h1{font-size:clamp(39px,9.4vw,52px);}
+ .wv-home-intro{font-size:15px;line-height:1.75;margin-top:17px;}
+ .wv-home-emblem.wv-floating-emblem .wv-reference-logo--hero{width:98%;height:clamp(112px,36vw,175px);}
+ .wv-home-emblem.wv-floating-emblem{min-height:clamp(250px,71vw,340px);}
+ .wv-gold-orbits{width:79%;}
+ .wv-home-actions{gap:14px;margin-top:24px;}
+}

@@ -1,0 +1,149 @@
+{
+  "brand": "Wedding Vibes Photography",
+  "logo": "/photos/wedding-vibes-logo.png",
+  "favicon": "",
+  "hero": "/photos/hero.jpg",
+  "headline": {
+    "en": "Wedding Vibes Photography",
+    "de": "Wedding Vibes Photography"
+  },
+  "intro": {
+    "de": "Bei Wedding Vibes Photography glauben wir, dass jeder Moment eine schöne Geschichte erzählt und jedes Foto für immer in Erinnerung bleiben sollte. Wir halten die kostbarsten Erinnerungen des Lebens fest: Hochzeiten, Pre-Wedding-Shootings, Paarporträts, Namensgebungsfeiern, Schwangerschafts-, Familien- und Firmenfotografie. Mit Kreativität, einem Blick fürs Detail und ehrlichen Emotionen schaffen wir Bilder, die Sie ein Leben lang begleiten.",
+    "en": "At Wedding Vibes Photography, we believe every moment tells a beautiful story, and every photograph deserves to be treasured forever. We specialize in capturing life's most precious memories through creative and timeless photography, including weddings, pre-wedding shoots, couple portraits, naming ceremonies, maternity shoots, family portraits, and corporate events. With an eye for detail, creativity, and a passion for capturing genuine emotions, we turn your special moments into beautiful photographs that you can cherish for a lifetime. Whether it's the joy of a wedding, the excitement of welcoming a new family member, or the warmth of togetherness, we make every frame meaningful, memorable, and uniquely yours."
+  },
+  "about": {
+    "de": "Wir glauben, dass die schönsten Bilder entstehen, wenn Menschen ganz sie selbst sein dürfen. Mit Ruhe, einem Gespür für echte Emotionen und einem natürlichen, zeitlosen Stil begleiten wir Ihre besonderen Momente – vom ersten Blick bis zum vertrauten Familienlachen.",
+    "en": "We believe the most beautiful images happen when people can simply be themselves. With patience, an eye for real emotion and a natural, timeless style, we capture your special moments, from a first glance to familiar family laughter."
+  },
+  "seoTitle": {
+    "de": "Wedding Vibes Photography | Paar-, Familien- & Eventfotografie",
+    "en": "Wedding Vibes Photography | Couples, Families & Events"
+  },
+  "seoDescription": {
+    "de": "Zeitlose Fotografie in Deutschland: Paarshootings, Pre-Wedding, Babybauch, Familie, Namensgebungsfeier und Firmenevents. Jetzt Termin anfragen.",
+    "en": "Timeless photography in Germany: couples, pre-wedding, maternity, family, naming ceremonies and corporate events. Request a session."
+  },
+  "legal": {
+    "de": "",
+    "en": ""
+  },
+  "privacy": {
+    "de": "",
+    "en": ""
+  },
+  "siteUrl": "",
+  "photographers": [
+    {
+      "id": "person-1",
+      "name": "Allwin",
+      "image": "",
+      "description": {
+        "de": "Emotionale Momente, natürliches Licht und zeitlose Erinnerungen.",
+        "en": "Emotional moments, natural light and timeless memories."
+      },
+      "email": "weddingvibes.kontakt@gmail.com",
+      "whatsapp": "",
+      "instagram": "",
+      "phone": "017656982785"
+    },
+    {
+      "id": "person-2",
+      "name": "Marc",
+      "image": "",
+      "description": {
+        "de": "Kreative Perspektiven und ein Gespür für authentische Geschichten.",
+        "en": "Creative perspectives and an eye for authentic stories."
+      },
+      "email": "weddingvibes.kontakt@gmail.com",
+      "whatsapp": "",
+      "instagram": "",
+      "phone": "015164101426"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "weddings",
+      "title": {
+        "en": "Wedding Photography",
+        "de": "Hochzeitsfotografie"
+      },
+      "description": {
+        "en": "From quiet vows to exuberant celebrations, we capture the honest emotion, beautiful details and unforgettable people who make your wedding yours.",
+        "de": "Vom stillen Ja-Wort bis zur ausgelassenen Feier: Wir halten echte Emotionen, schöne Details und die besonderen Menschen Ihrer Hochzeit fest."
+      },
+      "background": "/photos/hero.jpg"
+    },
+    {
+      "slug": "pre-wedding",
+      "title": {
+        "de": "Pre-Wedding Fotografie",
+        "en": "Pre-Wedding Photography"
+      },
+      "description": {
+        "de": "Die Vorfreude auf euren nächsten gemeinsamen Schritt, eingefangen in natürlichen und romantischen Bildern.",
+        "en": "The anticipation of your next chapter, captured in natural, romantic images."
+      },
+      "background": "/photos/pre-wedding-1.jpg"
+    },
+    {
+      "slug": "couples",
+      "title": {
+        "de": "Paarfotografie",
+        "en": "Couple Portraits"
+      },
+      "description": {
+        "de": "Ungezwungene Porträts, echte Nähe und Ihre ganz eigene Geschichte.",
+        "en": "Relaxed portraits, genuine connection and your own story."
+      },
+      "background": "/photos/couples-1.jpg"
+    },
+    {
+      "slug": "naming-ceremony",
+      "title": {
+        "de": "Namensgebungsfeier",
+        "en": "Naming Ceremony"
+      },
+      "description": {
+        "de": "Ein neuer Anfang, liebevolle Begegnungen und kostbare Erinnerungen an die Feier Ihres Kindes.",
+        "en": "A new beginning, loving encounters and cherished memories of your child's celebration."
+      },
+      "background": "/photos/naming-ceremony-1.jpg"
+    },
+    {
+      "slug": "maternity",
+      "title": {
+        "de": "Babybauch Fotografie",
+        "en": "Maternity Photography"
+      },
+      "description": {
+        "de": "Eine besondere Zeit des Wartens, voller Stärke, Sanftheit und Vorfreude.",
+        "en": "A special season of waiting, filled with strength, tenderness and anticipation."
+      },
+      "background": "/photos/maternity-1.jpg"
+    },
+    {
+      "slug": "family",
+      "title": {
+        "de": "Familienfotografie",
+        "en": "Family Photography"
+      },
+      "description": {
+        "de": "Echte Umarmungen, spontanes Lachen und die kleinen Momente, die das Leben ausmachen.",
+        "en": "Real hugs, spontaneous laughter and the little moments that make life."
+      },
+      "background": "/photos/family-1.jpg"
+    },
+    {
+      "slug": "corporate",
+      "title": {
+        "de": "Firmen- & Eventfotografie",
+        "en": "Corporate Events"
+      },
+      "description": {
+        "de": "Professionelle visuelle Geschichten für Unternehmen, Teams, Konferenzen und besondere Veranstaltungen.",
+        "en": "Professional visual stories for businesses, teams, conferences and special events."
+      },
+      "background": "/photos/corporate-1.jpg"
+    }
+  ]
+}

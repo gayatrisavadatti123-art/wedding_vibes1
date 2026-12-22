@@ -1,0 +1,113 @@
+/* Wedding Vibes V4 — ivory, espresso and warm botanical taupe. */
+:root{--ink:#2d1c13;--muted:#6d5240;--cream:#f6f1e7;--paper:#fffdf7;--olive:#5e3e2c;--gold:#af8b66;--line:#d8c6b1;--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif;--wv-ivory:#f4f0e5;--wv-espresso:#2c1c13;--wv-taupe:#9d7b60;--wv-beige:#eadbcb}
+body{background:var(--cream);color:var(--ink)}
+.site-header{background:var(--wv-ivory);color:var(--ink);border-bottom:1px solid #d9c7b3;position:sticky;top:0;z-index:30;box-shadow:0 3px 18px #4a301415}
+.header-inner{min-height:88px;gap:30px}
+.wv-brand{flex:0 0 auto}
+.wv-floral-logo{display:block;width:214px;max-width:100%;height:77px;position:relative;overflow:hidden;background:transparent}
+.wv-floral-logo>img{max-width:none;max-height:none;width:100%;height:100%;object-fit:contain;object-position:center}
+.wv-floral-logo.wv-logo-square>img{width:100%;height:auto;position:absolute;left:0;top:52%;transform:translateY(-52%);object-fit:contain}
+.wv-logo-fallback{display:flex;flex-direction:column;color:var(--wv-espresso);align-items:center;font:31px/1.05 var(--serif);white-space:nowrap;letter-spacing:-.045em}
+.wv-logo-fallback small{font:9px/1.5 var(--sans);letter-spacing:.32em;margin-top:5px}
+.wv-logo-fallback-large{font:clamp(38px,6vw,83px)/1.08 var(--serif);white-space:normal;text-align:center}
+.wv-logo-fallback-large small{font-size:clamp(10px,2vw,20px);letter-spacing:.36em}
+.nav{font-size:14px;gap:34px;font-weight:500}
+.nav a{padding:8px 0;opacity:1;color:#574030}
+.nav a.active,.nav a:hover{color:#2e1d12}
+.nav a:after{background:#a6805d;height:2px;bottom:-3px}
+.head-actions{gap:8px}
+.button{background:#5d3d2b;border:1px solid #5d3d2b;border-radius:4px;color:#fff9ed;box-shadow:0 5px 16px #39251418}
+.button:hover{background:#7b543c;color:#fff9ed;border-color:#7b543c}
+.button-cream{color:#563b2b;background:#f7eddd;border-color:#cab296}
+.wv-theme{color:var(--ink);background:#e9ddcb;scroll-margin-top:100px}
+.wv-theme-background img{filter:blur(6px) sepia(.11);transform:translate3d(0,var(--parallax),0) scale(1.075)}
+.wv-theme-overlay{background:linear-gradient(103deg,#f7f0e4e8,#f0e5d4c2 52%,#eadac8a8)}
+.wv-category:nth-of-type(even) .wv-theme-overlay{background:linear-gradient(105deg,#eee1d1e6,#f8f1e5c2 60%,#eadaca9e)}
+.wv-theme h1,.wv-theme h2,.wv-theme h3{color:#302016}
+.wv-theme p{color:#5c4432}
+.wv-theme .eyebrow{color:#77553c;letter-spacing:.16em;font-weight:600}
+.wv-theme-link{border-bottom-color:#a8805c;color:#5d3d2b}
+.wv-theme-link:hover{color:#2d1c13}
+.wv-home-hero{min-height:calc(100svh - 88px);background:#ede0d0}
+.wv-home-hero .wv-theme-overlay{background:linear-gradient(90deg,#f9f3e9f2 0%,#f4e9dbc9 52%,#e8d6c392 100%)}
+.wv-home-hero .wv-theme-background img{filter:blur(5px) sepia(.13);object-position:65% center}
+.wv-home-hero .wv-theme-content{padding-block:76px}
+.wv-home-layout{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,96px)}
+.wv-home-copy h1{font-size:clamp(51px,6.2vw,96px);color:#2e1c12;line-height:1.01;text-shadow:none;letter-spacing:-.055em}
+.wv-home-intro{color:#563d2c!important;text-shadow:none;font-size:clamp(15px,1.27vw,18px);line-height:1.83;margin-top:23px}
+.wv-home-emblem{min-height:330px;padding:28px;border-radius:9px;border:1px solid #bd9a7780;background:linear-gradient(145deg,#fffdf3bd,#f1e6d5bd);box-shadow:0 22px 60px #5b3a252d;isolation:isolate;overflow:hidden}
+.wv-home-emblem .wv-lens-3d{z-index:-1;opacity:.55;top:50%;left:50%;height:370px;width:370px;transform:translate(-50%,-50%)}
+.wv-home-emblem .wv-floral-logo-large{width:100%;height:auto;aspect-ratio:2.72;z-index:2;background:var(--wv-ivory);border-radius:4px;box-shadow:0 7px 30px #52341d1b}
+.wv-home-emblem .wv-floral-logo-large img{max-width:none;max-height:none}
+.wv-home-emblem .wv-logo-fallback-large{position:relative;z-index:2;text-shadow:0 2px 18px #f9f0df}
+.wv-home-actions .button{min-height:55px}
+.wv-about-intro,.wv-collections-intro,.wv-contact-intro{border-bottom:1px solid #d8c4ac}
+.wv-collections-intro .wv-theme-content,.wv-about-intro .wv-theme-content,.wv-contact-intro .wv-theme-content{padding-block:56px 58px}
+.wv-collection-head h1,.wv-about-intro h1,.wv-contact-intro h1{color:#2c1c13}
+.wv-collection-tabs button,.wv-collection-tabs a{background:#fffcf4d9;color:#5c3e2b;border:1px solid #c7ac8f;box-shadow:0 2px 5px #37211308;transition:background .18s ease,color .18s ease,box-shadow .18s ease}
+.wv-collection-tabs button.active,.wv-collection-tabs button:hover,.wv-collection-tabs a:hover{background:#603d2a;color:#fff8ea;border-color:#603d2a;box-shadow:0 5px 12px #4b2f231c}
+.wv-category{border-top:1px solid #bc9b7440}
+.wv-collection .wv-theme-content{padding-block:52px 64px}
+.wv-photo-total{font-size:12px;color:#6c4a32;border:1px solid #b99370;padding:7px 12px;background:#fcf8ed91;border-radius:3px;white-space:nowrap}
+.wv-photo-card{padding:6px;border:1px solid #d9c4ad;background:#fff8ec;box-shadow:0 12px 28px #3b241d35;border-radius:5px}
+.wv-photo-card[data-tilting="true"]{box-shadow:0 18px 37px #3d281f55,0 3px 6px #3c271e2c}
+.wv-photo-card img{background:#f3e9db!important;object-fit:contain!important}
+.wv-frame-line{border-color:#c4a98c66}
+.wv-add,.wv-publish{background:#6b4932;color:#fff8ec;border-color:#6b4932}
+.wv-add:hover,.wv-publish:hover{background:#573823;color:#fff9ee}
+.wv-edit,.wv-more,.wv-photo-controls button{background:#fff9ed;color:#5a3d27;border:1px solid #bd9c7c}
+.wv-edit:hover,.wv-more:hover,.wv-photo-controls button:hover{background:#e7d6c4;color:#3b2315}
+.wv-gallery-notice,.wv-gallery-actions small,.wv-empty{color:#593c2a!important}
+.wv-empty{background:#fffaf0a8;border:1px dashed #b89b7e;border-radius:6px;min-height:118px;display:grid;place-items:center;font-size:15px}
+.wv-admin-sample-note{margin:0 0 14px;background:#f8eddb;border:1px solid #d5ba95;padding:10px 14px;border-radius:4px;font-size:13px}
+.wv-sample-tag{padding:5px 8px;border-radius:2px;background:#f8f0e4;color:#6b4f38;font-size:11px;border:1px solid #d5bca1;line-height:1.4}
+.wv-photo-sample-tag{display:inline-block;margin-top:6px}
+.wv-admin-collection-link{margin-top:18px;display:inline-flex}
+.wv-story-panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.wv-story-panel>div{background:#fffaf0e6;border:1px solid #cfb599;padding:36px 32px;border-radius:6px;box-shadow:0 12px 32px #4d30171b}
+.wv-story-panel h2{font-size:clamp(32px,4vw,52px);margin-bottom:16px}
+.wv-story-panel p{font-size:16px;line-height:1.75;max-width:620px}
+.wv-service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.wv-service-card{display:flex;flex-direction:column;min-width:0;background:#fffaf1;border:1px solid #cfb89c;border-radius:7px;overflow:hidden;box-shadow:0 9px 31px #5639221a;transition:transform .3s,box-shadow .3s}
+.wv-service-card:hover{transform:perspective(800px) rotateX(1deg) translateY(-5px);box-shadow:0 18px 36px #5b3c252e}
+.wv-service-image{position:relative;height:220px;background:#e8dacc;display:flex;justify-content:center;align-items:center}
+.wv-service-image img{width:100%;height:100%;object-fit:contain;filter:none!important}
+.wv-service-image .wv-sample-tag{position:absolute;left:10px;bottom:10px}
+.wv-service-body{padding:24px 20px;display:flex;flex-direction:column;align-items:flex-start;gap:13px;flex:1}
+.wv-service-body h3{font-size:clamp(23px,2.5vw,35px)}
+.wv-service-body p{font-size:14px;color:#624835;line-height:1.65;flex:1}
+.wv-service-body .wv-theme-link{margin-top:3px}
+.wv-contact-v4{min-height:calc(100svh - 88px)}
+.wv-contact-v4 .wv-section-heading{margin-bottom:34px}
+.wv-contact-v4 .wv-section-heading p{font-size:17px;max-width:650px}
+.wv-contact-v4 .wv-people-grid{gap:30px}
+.wv-contact-v4 .wv-person-card{grid-template-columns:minmax(0,40%) minmax(0,1fr);padding:15px;gap:20px;border:1px solid #ccb08f;background:#fffaf1;box-shadow:0 15px 30px #5d3d2529;border-radius:7px}
+.wv-contact-v4 .wv-person-portrait{min-height:285px;height:100%;background:linear-gradient(145deg,#e8d6bf,#f6e9d7);border-color:#c3a381}
+.wv-contact-v4 .wv-person-portrait img{object-fit:contain!important}
+.wv-contact-v4 .wv-person-details{padding:20px 10px 20px 0}
+.wv-person-role{text-transform:uppercase;font-size:11px!important;font-weight:600;letter-spacing:.15em;color:#8a6247!important;margin:0 0 8px!important}
+.wv-person-details h2{font-size:clamp(32px,4vw,54px);line-height:1.08;margin:0 0 17px}
+.wv-person-contacts{font-size:14px;gap:15px;margin:0 0 23px}
+.wv-person-contacts>div{grid-template-columns:62px minmax(0,1fr);gap:10px;align-items:start}
+.wv-person-contacts dt{color:#886043}
+.wv-person-contacts dd{color:#4c3321;overflow-wrap:anywhere}
+.wv-person-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.wv-person-actions .button{min-height:43px;padding:10px 14px;gap:10px}
+.wv-contact-mail{font-size:13px;text-decoration:underline;color:#6a4932;text-underline-offset:3px}
+.footer{background:#ece0cf;color:#3d281c;padding-top:44px}
+.footer-main h3{color:#483020;letter-spacing:.1em}
+.footer-main>div:not(:first-child) a,.footer-main>div:not(:first-child) button,.footer-bottom{color:#684d38}
+.footer-bottom{border-top-color:#c9b194}
+.footer .wv-floral-logo{width:185px;height:67px}
+.custom-cursor{border-color:#a98261}
+.admin-shell,.admin-login{background:#f6efe5}
+.admin-side{background:#593b2b}
+.admin-status{background:#eddbc4;color:#4c3222}
+.calendar-day.available,.calendar-legend .available{background:#d4ebd7;color:#245b35}
+.calendar-day.booked,.calendar-legend .booked{background:#f4cdc9;color:#9a352c}
+.calendar-day.pending,.calendar-legend .pending{background:#fce5aa;color:#845a06}
+.calendar-day.unavailable,.calendar-legend .unavailable{background:#e8e8e7;color:#71726e}
+@media(max-width:1050px){.wv-home-layout{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px}.wv-contact-v4 .wv-person-card{grid-template-columns:1fr;gap:14px}.wv-contact-v4 .wv-person-portrait{height:245px;min-height:0}.wv-contact-v4 .wv-person-details{padding:8px 12px 14px}.wv-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.header-inner{min-height:75px;gap:18px}.wv-floral-logo{width:174px;height:63px}.nav{top:75px;background:#fbf5e9;padding:25px}.wv-home-hero .wv-theme-content{padding-block:40px 53px}.wv-home-layout{display:flex;flex-direction:column;gap:25px;align-items:stretch}.wv-home-emblem{order:0;min-height:220px;padding:20px;max-width:520px;width:100%;align-self:center}.wv-home-emblem .wv-lens-3d{height:270px;width:270px}.wv-home-copy{order:1}.wv-home-copy h1{font-size:clamp(45px,9vw,76px)}.wv-home-intro{margin-top:18px}.wv-person-card{min-width:0}.wv-contact-v4 .wv-people-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.wv-story-panel{gap:14px}.wv-story-panel>div{padding:23px 19px}.wv-service-image{height:180px}.wv-service-grid{gap:15px}}
+@media(max-width:600px){.header-inner{width:calc(100% - 28px);gap:9px}.wv-floral-logo{width:148px;height:54px}.wv-logo-fallback{font-size:24px}.wv-logo-fallback small{font-size:8px}.wv-logo-fallback-large{font-size:45px}.wv-logo-fallback-large small{font-size:12px}.wv-home-emblem{padding:13px;min-height:170px}.wv-home-emblem .wv-lens-3d{width:210px;height:210px}.wv-home-layout{gap:20px}.wv-home-hero .wv-theme-content{padding-block:28px 40px}.wv-home-hero .wv-theme-overlay{background:linear-gradient(90deg,#f9f2e6e0,#f1e4d4ce)}.wv-home-actions{gap:14px}.wv-home-copy h1{font-size:47px}.wv-home-intro{font-size:15px;line-height:1.73}.wv-story-panel,.wv-contact-v4 .wv-people-grid{grid-template-columns:1fr}.wv-service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.wv-service-image{height:145px}.wv-service-body{padding:12px;gap:9px}.wv-service-body h3{font-size:22px;overflow-wrap:anywhere}.wv-service-body p{font-size:12px}.wv-service-body a{font-size:11px;white-space:normal}.wv-sample-tag{font-size:9px;padding:4px 6px}.wv-service-image .wv-sample-tag{left:6px;bottom:6px}.wv-contact-v4 .wv-person-card{grid-template-columns:1fr;padding:12px}.wv-contact-v4 .wv-person-portrait{height:250px}.wv-person-details h2{font-size:40px}.wv-contact-v4 .wv-person-details{padding:11px 8px}.wv-person-contacts{font-size:14px}.wv-collections-intro .wv-theme-content,.wv-about-intro .wv-theme-content,.wv-contact-intro .wv-theme-content{padding-block:36px}.wv-collection .wv-theme-content{padding-block:37px}.wv-footer .brand img{max-width:100%}}
+@media(prefers-reduced-motion:reduce){.wv-service-card,.wv-service-card:hover{transition:none;transform:none}.wv-theme-background img{transform:scale(1.075)}}

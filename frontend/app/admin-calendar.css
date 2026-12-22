@@ -1,0 +1,114 @@
+/* Admin booking calendar: a clear, accessible monthly schedule in the studio palette. */
+.ac-panel{
+ --ac-border:#e4ddd2;--ac-muted:#786a5e;--ac-text:#342a23;
+ --ac-red:#a53f47;--ac-red-bg:#fcecee;--ac-amber:#956315;--ac-amber-bg:#fff1d7;
+ --ac-green:#32734f;--ac-green-bg:#edf8ef;--ac-gray:#73716f;--ac-gray-bg:#f2f1ef;
+ border-radius:15px;padding:24px;background:#fffdf9;box-shadow:0 7px 24px #60422b08;color:var(--ac-text);min-width:0;
+}
+.ac-panel *{box-sizing:border-box;}
+.ac-panel button{font:inherit;color:inherit;cursor:pointer;}
+.ac-panel button:disabled{cursor:default;opacity:.5;}
+.ac-panel button:focus-visible{outline:2px solid #93633d;outline-offset:3px;}
+.ac-top{display:flex;align-items:flex-end;justify-content:space-between;gap:15px;margin-bottom:21px;}
+.ac-label{font-size:12px;font-weight:700;color:var(--ac-muted);display:block;margin-bottom:7px;}
+.ac-person-control{min-width:0;}
+.ac-person-picker{display:flex;flex-wrap:wrap;gap:5px;padding:4px;border:1px solid var(--ac-border);border-radius:11px;background:#f7f1e8;}
+.ac-person-picker button{display:inline-flex;align-items:center;gap:9px;border:1px solid transparent;border-radius:8px;padding:8px 16px;background:transparent;font-size:14px;font-weight:700;white-space:nowrap;}
+.ac-person-picker button.active{color:white;background:#68472f;box-shadow:0 3px 8px #4d362629;}
+.ac-avatar{display:inline-grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#e7d7c2;color:#634329;font-size:12px;font-weight:800;}
+.ac-person-picker button.active .ac-avatar{background:#f7e9d6;color:#634329;}
+.ac-secondary,.ac-arrow{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--ac-border);border-radius:8px;background:white;font-size:13px!important;font-weight:700!important;padding:10px 14px;white-space:nowrap;min-height:40px;}
+.ac-secondary:hover,.ac-arrow:hover{background:#f6eee4;}
+.ac-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:26px;}
+.ac-metric{display:flex;align-items:center;gap:11px;border:1px solid var(--ac-border);border-radius:10px;padding:13px 15px;background:white;min-width:0;}
+.ac-metric i{display:block;width:5px;height:39px;border-radius:4px;flex:0 0 5px;}
+.ac-metric-booked i{background:var(--ac-red);}
+.ac-metric-pending i{background:#d39938;}
+.ac-metric-available i{background:var(--ac-green);}
+.ac-metric strong{display:block;font-size:25px;line-height:1.15;letter-spacing:-.04em;font-variant-numeric:tabular-nums;}
+.ac-metric span{display:block;font-size:12px;color:var(--ac-muted);line-height:1.4;margin-top:3px;font-weight:600;}
+.ac-calendar-toolbar{display:flex;justify-content:space-between;align-items:center;margin:0 0 15px;gap:12px;}
+.ac-month-control{display:flex;align-items:center;gap:11px;min-width:0;}
+.ac-month-control h2{font:600 23px/1.2 var(--sans)!important;letter-spacing:-.03em;margin:0!important;min-width:0;}
+.ac-arrow{min-width:38px;width:38px;padding:6px;font-size:25px!important;line-height:1;}
+.ac-legend{display:flex;flex-wrap:wrap;gap:9px 15px;margin:0 0 14px;}
+.ac-legend span{font-size:11px;font-weight:600;color:var(--ac-muted);display:flex;align-items:center;gap:5px;}
+.ac-legend i{width:10px;height:10px;border-radius:3px;display:inline-block;border:1px solid currentColor;}
+.ac-state-available{--ac-state:var(--ac-green);--ac-tint:var(--ac-green-bg);}
+.ac-state-booked{--ac-state:var(--ac-red);--ac-tint:var(--ac-red-bg);}
+.ac-state-pending{--ac-state:var(--ac-amber);--ac-tint:var(--ac-amber-bg);}
+.ac-state-closed,.ac-state-past{--ac-state:var(--ac-gray);--ac-tint:var(--ac-gray-bg);}
+.ac-legend i{background:var(--ac-tint);color:var(--ac-state);}
+.ac-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px;background:var(--ac-border);border:1px solid var(--ac-border);border-radius:11px;overflow:hidden;min-width:0;}
+.ac-weekday{font-size:11px;text-transform:uppercase;letter-spacing:.055em;background:#f3ede3;padding:12px 5px;text-align:center;font-weight:700;color:#66584b;}
+.ac-blank{background:#f7f5f1;min-height:120px;}
+.ac-day{display:flex;flex-direction:column;gap:7px;align-items:stretch;background:#fffdf9;border:0;text-align:left;padding:9px 8px 11px;min-height:127px;min-width:0;position:relative;overflow:hidden;box-shadow:none;}
+.ac-day.ac-state-closed,.ac-day.ac-state-past{background:#f7f6f3;}
+.ac-day.ac-state-available{background:#f7fbf6;}
+.ac-day.ac-state-booked{background:#fff9f8;}
+.ac-day.ac-state-pending{background:#fffcf3;}
+.ac-day:hover{box-shadow:inset 0 0 0 2px #cbb49b;z-index:1;}
+.ac-day.selected{box-shadow:inset 0 0 0 2px #815b3a;z-index:1;}
+.ac-day.is-today .ac-day-number{background:#68472f;color:white;}
+.ac-day-head{display:flex;align-items:center;justify-content:space-between;gap:5px;}
+.ac-day-number{font-size:14px;font-weight:800;line-height:1;display:inline-grid;place-items:center;width:25px;height:25px;border-radius:50%;flex:none;}
+.ac-day-status{display:flex;align-items:center;gap:4px;color:var(--ac-state);line-height:1.25;font-size:10px;font-weight:700;word-break:normal;}
+.ac-day-status i,.ac-dot{width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:currentColor;display:inline-block;}
+.ac-events{display:flex;flex-direction:column;gap:5px;min-width:0;}
+.ac-event{display:block;border-radius:6px;border-left:3px solid var(--ac-event-color);padding:6px 6px 7px;background:var(--ac-event-bg);color:#392c26;min-width:0;overflow-wrap:anywhere;}
+.ac-event.is-booked{--ac-event-color:var(--ac-red);--ac-event-bg:var(--ac-red-bg);}
+.ac-event.is-pending{--ac-event-color:var(--ac-amber);--ac-event-bg:var(--ac-amber-bg);}
+.ac-event-status{display:flex;align-items:center;gap:4px;font-size:9px;line-height:1.3;font-weight:700;color:var(--ac-event-color);margin-bottom:3px;}
+.ac-event strong{display:block;font-size:12px;line-height:1.25;font-weight:800;}
+.ac-event-meta{display:block;font-size:10px;line-height:1.35;margin-top:3px;color:#5e5146;}
+.ac-free-slots{font-size:10px;font-weight:700;line-height:1.25;color:var(--ac-green);}
+.ac-mobile-count{display:none;}
+.ac-detail{margin-top:18px;padding:17px;border:1px solid var(--ac-border);background:white;border-radius:11px;}
+.ac-detail-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:12px;}
+.ac-detail-heading .ac-label{margin:0 0 6px;}
+.ac-panel .ac-detail-heading h3,.ac-panel .ac-mobile-agenda h3{font-size:16px;font-weight:700;line-height:1.3;margin:0;}
+.ac-state-badge{border-radius:5px;padding:5px 8px;background:var(--ac-tint);color:var(--ac-state);font-size:11px;white-space:nowrap;font-weight:700;}
+.ac-detail-events{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:9px;margin:0 0 10px;}
+.ac-event-detail{padding:10px 12px;}
+.ac-event-detail strong{font-size:14px;}
+.ac-event-detail .ac-event-meta{font-size:12px;}
+.ac-event-detail .ac-event-status{font-size:10px;}
+.ac-empty,.ac-remaining{font-size:13px;margin-bottom:10px;color:var(--ac-muted);}
+.ac-remaining{color:var(--ac-green);font-weight:700;}
+.ac-mobile-agenda{display:none;}
+.ac-shared-rules{border-radius:11px;}
+.ac-rules-caption{color:var(--muted);font-size:13px;margin:-10px 0 18px;}
+@media(max-width:1150px){.ac-panel{padding:18px;}.ac-day{padding:7px 5px 9px;}.ac-event{padding:5px 4px 6px;}.ac-event strong{font-size:11px;}.ac-event-meta{font-size:10px;}.ac-event-detail{padding:10px 12px;}}
+@media(max-width:760px){
+ .ac-panel{padding:12px;border-radius:10px;}
+ .ac-top{align-items:flex-end;gap:8px;margin-bottom:16px;}
+ .ac-person-picker button{padding:7px 9px;font-size:12px;gap:5px;}
+ .ac-avatar{width:20px;height:20px;font-size:10px;}
+ .ac-summary{gap:5px;margin-bottom:17px;}
+ .ac-metric{padding:9px 6px;gap:5px;}
+ .ac-metric i{width:3px;flex-basis:3px;height:34px;}
+ .ac-metric strong{font-size:19px;}
+ .ac-metric span{font-size:10px;}
+ .ac-month-control h2{font-size:18px!important;}
+ .ac-month-control{gap:5px;}
+ .ac-secondary{padding:8px 9px;font-size:12px!important;}
+ .ac-arrow{min-width:32px;width:32px;}
+ .ac-weekday{font-size:10px;padding:9px 1px;}
+ .ac-day{min-height:63px;padding:4px 3px 6px;gap:3px;}
+ .ac-blank{min-height:63px;}
+ .ac-day-number{font-size:12px;width:21px;height:21px;}
+ .ac-day-head{gap:1px;}
+ .ac-mobile-count{display:inline-grid;place-items:center;width:15px;height:15px;border-radius:10px;background:var(--ac-tint);color:var(--ac-state);font-weight:800;font-size:9px;}
+ .ac-mobile-count:empty{visibility:hidden;}
+ .ac-day-status{font-size:9px;line-height:1.1;overflow:hidden;}
+ .ac-day-status i{width:5px;height:5px;flex-basis:5px;}
+ .ac-day .ac-events,.ac-day .ac-free-slots{display:none;}
+ .ac-day:not(.ac-state-available) .ac-day-status{font-size:0;}
+ .ac-day:not(.ac-state-available) .ac-day-status i{height:8px;width:8px;flex-basis:8px;}
+ .ac-detail{padding:13px;}
+ .ac-mobile-agenda{display:block;margin-top:20px;}
+ .ac-mobile-agenda h3{margin-bottom:12px!important;}
+ .ac-mobile-agenda p{font-size:13px;color:var(--ac-muted);}
+ .ac-agenda-day{border-top:1px solid var(--ac-border);padding:10px 0;}
+ .ac-agenda-day>strong{display:block;font-size:13px;margin-bottom:7px;}
+}

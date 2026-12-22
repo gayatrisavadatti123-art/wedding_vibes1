@@ -1,0 +1,29 @@
+/* V6 | Floating floral wordmark and gold orbital curves, following the supplied home reference. */
+.wv-home-hero{background:#e8d9c8}
+.wv-home-hero .wv-theme-background img{filter:blur(clamp(7px,1.0vw,12px)) sepia(.12);object-position:72% 47%;transform:translate3d(0,var(--parallax),0) scale(1.08)}
+.wv-home-hero .wv-theme-overlay{background:linear-gradient(90deg,#f5eee3eb 0%,#eee4d5dd 45%,#e8d6c1ac 100%)}
+.wv-home-hero .wv-theme-content{z-index:auto;perspective:none;padding-block:clamp(48px,6.4vw,82px) 64px}
+.wv-home-layout{grid-template-columns:minmax(0,.99fr) minmax(0,1.01fr);gap:clamp(31px,5vw,75px);align-items:center}
+.wv-home-copy h1{line-height:1.02;text-wrap:balance;color:#2b1b12}
+.wv-home-intro{color:#533d2c!important;line-height:1.83}
+.wv-home-emblem.wv-floating-emblem{position:relative;display:grid;place-items:center;z-index:auto;isolation:auto;perspective:none;min-width:0;width:100%;min-height:clamp(350px,43vw,570px);padding:0;margin:0;background:transparent;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.wv-emblem-glow{position:absolute;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 51% 50%,#fff9edeb 0%,#fff7e6bb 26%,#fff3de6c 45%,#fdf0d820 60%,transparent 76%);filter:blur(7px)}
+.wv-gold-orbits{position:absolute;z-index:1;pointer-events:none;top:50%;left:50%;width:min(77%,460px);aspect-ratio:1;transform:translate(-50%,-50%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 27%,transparent 32%,transparent 68%,#000 73%,#000 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 27%,transparent 32%,transparent 68%,#000 73%,#000 100%)}
+.wv-gold-orbits i{position:absolute;display:block;inset:1%;border-radius:50%;border:2px solid #af8d62;border-top-color:#c4a171;border-right-color:#b59469;border-bottom-color:#9d7b52;border-left-color:#c4a77f;transform:rotate(-37deg) scaleX(.99) scaleY(.77);opacity:.91;box-shadow:0 1px 3px #70512c14;animation:wv-gold-orbit 10s ease-in-out infinite}
+.wv-gold-orbits i:nth-child(2){inset:7.5%;border-width:1.7px;transform:rotate(-25deg) scaleX(1) scaleY(.84);opacity:.82;animation-delay:-2.4s}
+.wv-gold-orbits i:nth-child(3){inset:15%;border-width:1.5px;transform:rotate(-18deg) scaleX(1) scaleY(.88);opacity:.74;animation-delay:-5s}
+@keyframes wv-gold-orbit{0%,100%{border-top-color:#c4a171;border-bottom-color:#9d7b52}50%{border-top-color:#d5b887;border-bottom-color:#b79a70}}
+/* Keep the professional Three.js lens animation as a delicate dimensional accent;
+   the centre is masked to keep the actual logo completely clear. */
+.wv-home-emblem.wv-floating-emblem .wv-lens-3d{position:absolute;z-index:1;right:auto;top:50%;left:50%;width:min(79%,465px);height:auto;aspect-ratio:1;transform:translate(-50%,-50%) rotate(-25deg);opacity:.23;pointer-events:none;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 27%,transparent 33%,transparent 67%,#000 73%,#000 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 27%,transparent 33%,transparent 67%,#000 73%,#000 100%)}
+.wv-floating-emblem .wv-lens-fallback{display:none}
+.wv-home-emblem.wv-floating-emblem .wv-floral-logo-large{position:relative;z-index:3;width:min(92%,610px);max-width:100%;height:auto;aspect-ratio:2.72;overflow:hidden;padding:0;margin:0;background:transparent;border:none;border-radius:0;box-shadow:none;mix-blend-mode:multiply}
+.wv-home-emblem.wv-floating-emblem .wv-floral-logo-large>img{display:block;max-width:none;max-height:none;filter:contrast(1.08) brightness(1.055)}
+.wv-home-emblem.wv-floating-emblem .wv-floral-logo-large.wv-logo-square>img{width:100%;height:auto;top:51.8%;left:0;transform:translateY(-51.8%);object-fit:contain}
+.wv-home-emblem.wv-floating-emblem .wv-logo-fallback-large{z-index:3;max-width:95%;text-shadow:none;color:#392216}
+.wv-hero-glint{position:absolute;z-index:2;right:8%;bottom:12%;width:clamp(33px,5.8vw,65px);aspect-ratio:1;background:linear-gradient(135deg,#fff9efef,#fff1d8b3);clip-path:polygon(50% 0%,61% 35%,100% 50%,61% 65%,50% 100%,39% 65%,0% 50%,39% 35%);opacity:.8;pointer-events:none;animation:wv-emblem-glimmer 7s ease-in-out infinite}
+@keyframes wv-emblem-glimmer{0%,100%{opacity:.62;transform:scale(.96)}50%{opacity:.94;transform:scale(1.04)}}
+@media(max-width:1060px){.wv-home-layout{gap:28px}.wv-home-emblem.wv-floating-emblem{min-height:395px}.wv-home-emblem.wv-floating-emblem .wv-floral-logo-large{width:95%}.wv-gold-orbits{width:78%}.wv-hero-glint{right:7%;bottom:10%}}
+@media(max-width:860px){.wv-home-layout{display:flex;flex-direction:column;gap:26px;align-items:stretch}.wv-home-hero .wv-theme-content{padding-block:28px 49px}.wv-home-emblem.wv-floating-emblem{min-height:clamp(285px,62vw,435px);max-width:630px;align-self:center;order:0}.wv-home-emblem.wv-floating-emblem .wv-floral-logo-large{width:min(88%,490px)}.wv-gold-orbits{width:min(75%,380px)}.wv-home-emblem.wv-floating-emblem .wv-lens-3d{width:min(77%,390px)}.wv-home-hero .wv-theme-background img{object-position:65% center}.wv-hero-glint{right:10%;bottom:11%;width:45px}.wv-home-hero .wv-theme-overlay{background:linear-gradient(0deg,#f9f1e7ec 5%,#f1e2d0d9 52%,#ead4bca8 100%)}}
+@media(max-width:600px){.wv-home-hero .wv-theme-content{padding-block:18px 38px}.wv-home-emblem.wv-floating-emblem{min-height:clamp(250px,71vw,340px)}.wv-home-emblem.wv-floating-emblem .wv-floral-logo-large{width:94%}.wv-gold-orbits{width:79%}.wv-home-emblem.wv-floating-emblem .wv-lens-3d{width:80%}.wv-hero-glint{width:34px;right:7%;bottom:9%}.wv-emblem-glow{filter:blur(4px)}.wv-home-layout{gap:17px}.wv-gold-orbits i{border-width:1.5px}.wv-gold-orbits i:nth-child(2){border-width:1.3px}.wv-gold-orbits i:nth-child(3){border-width:1.15px}}
+@media(prefers-reduced-motion:reduce){.wv-home-hero .wv-theme-background img{transform:scale(1.08)}.wv-gold-orbits i,.wv-hero-glint{animation:none!important}}
